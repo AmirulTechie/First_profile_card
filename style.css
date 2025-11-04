@@ -1,0 +1,80 @@
+*,
+*::after,
+*::before{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.card{
+    margin-top: 80px;
+    width: 300px;
+    height: 550px;
+    border: 1px solid black;
+    box-shadow: 5px 5px 10px black ;
+}
+
+img{
+    width: 100%;
+    height: 350px;
+}
+
+.info{
+    margin-left: 10px;
+}
+
+.info p{
+    font-size: 14px;
+    color: #1f1f1f;
+}
+.card_footer{
+    display: flex;
+}
+.brand_logos{
+    cursor: pointer;
+    display: inline-block;
+    margin-top: 100px;
+}
+
+.logos{
+    margin-left: 4px;
+    display: inline-block;
+}
+
+.logos:hover{
+    transform: scale(1.2);
+    transition: 0.2s;
+}
+
+.logos:active{
+    transform: translateY(2px);
+}
+
+button{
+    display: inline-block;
+    background-color: orange;
+    width: 80px;
+    height: 40px;
+    margin-left: 120px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 15px;
+    transition: background-color 0.3 ease;
+}
+
+button:hover{
+    background-color: rgb(243, 186, 79);
+    transform: scale(1.1);
+}
+
+button:active{
+    transform: translateY(2px);
+}
